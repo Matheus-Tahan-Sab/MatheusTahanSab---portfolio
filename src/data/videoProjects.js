@@ -2,14 +2,6 @@
 // Novos trabalhos do canal LukeNIN conferidos no YouTube em 26/11/2026.
 export const videoProjects = [
   {
-    id: 'Mj0Uc6d8Dqw',
-    title: 'ZEREI DARK SOULS 2 COM A BUILD MAIS QUEBRADA DO GAME',
-    category: 'Vídeos longos',
-    description: 'Edição para o canal LukeNIN.',
-    href: 'https://www.youtube.com/watch?v=Mj0Uc6d8Dqw&t=353s',
-    thumbnail: 'https://i.ytimg.com/vi/Mj0Uc6d8Dqw/hqdefault.jpg',
-  },
-  {
     id: 'VQHU3TsydKg',
     title: 'COMO PEGAR A MCLAREN SENNA NO GTA 6!!!',
     category: 'Vídeos longos',
@@ -32,6 +24,14 @@ export const videoProjects = [
     description: 'Edição para o canal LukeNIN.',
     href: 'https://www.youtube.com/watch?v=74puA8LQlw0&t=6s',
     thumbnail: 'https://i.ytimg.com/vi/74puA8LQlw0/hqdefault.jpg',
+  },
+  {
+    id: 'Mj0Uc6d8Dqw',
+    title: 'ZEREI DARK SOULS 2 COM A BUILD MAIS QUEBRADA DO GAME',
+    category: 'Vídeos longos',
+    description: 'Edição para o canal LukeNIN.',
+    href: 'https://www.youtube.com/watch?v=Mj0Uc6d8Dqw&t=353s',
+    thumbnail: 'https://i.ytimg.com/vi/Mj0Uc6d8Dqw/hqdefault.jpg',
   },
   {
     id: 'yHIDO4bpp2U',
