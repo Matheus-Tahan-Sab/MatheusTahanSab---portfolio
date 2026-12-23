@@ -15,6 +15,47 @@ function ContactIcon({ type }) {
   return <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">{shapes[type]}</svg>;
 }
 
+const discordUsername = 'tahanzinhopvp';
+
+function DiscordContact() {
+  const [copyStatus, setCopyStatus] = useState('');
+  const english = document.documentElement.lang === 'en';
+
+  async function copyUsername(event) {
+    event.stopPropagation();
+    try {
+      await navigator.clipboard.writeText(discordUsername);
+      setCopyStatus(english ? 'Username copied!' : 'Usuário copiado!');
+    } catch {
+      setCopyStatus(english
+        ? 'Could not copy automatically. Select and copy the username above.'
+        : 'Não foi possível copiar automaticamente. Selecione e copie o usuário acima.');
+    }
+  }
+
+  return <li>
+    <a href="https://discord.com/channels/@me" target="_blank" rel="noopener noreferrer">
+      <ContactIcon type="discord" />
+      <span><small>Discord</small>{english ? 'Open Discord' : 'Abrir Discord'}</span>
+      <span aria-hidden="true">↗</span>
+    </a>
+    <div style={{ padding: '0.25rem 0.75rem 1rem' }}>
+      <p style={{ margin: '0 0 0.6rem', overflowWrap: 'anywhere' }}>
+        <strong translate="no" style={{ userSelect: 'all' }}>{discordUsername}</strong>
+      </p>
+      <button className="button" type="button" onClick={copyUsername} style={{ minHeight: 44, maxWidth: '100%' }}>
+        {english ? 'Copy username' : 'Copiar usuário'}
+      </button>
+      <p style={{ margin: '0.6rem 0 0', fontSize: '0.875rem', lineHeight: 1.5 }}>
+        {english
+          ? 'In Discord, go to Friends → Add Friend and paste this username. Once accepted, you can send me a message.'
+          : 'No Discord, vá em Amigos → Adicionar amigo e cole este usuário. Após eu aceitar, você poderá me enviar uma mensagem.'}
+      </p>
+      <p role="status" aria-live="polite" style={{ margin: '0.4rem 0 0', fontSize: '0.875rem' }}>{copyStatus}</p>
+    </div>
+  </li>;
+}
+
 export default function Contact({ editing = false, onExit }) {
   const [sending, setSending] = useState(false);
   const [status, setStatus] = useState('');
@@ -48,7 +89,7 @@ export default function Contact({ editing = false, onExit }) {
           <p>{editing ? 'Me conte sobre seu canal, o estilo que você procura e o formato do vídeo. Vamos pensar juntos em uma edição que combine com você.' : 'Tem uma oportunidade, uma ideia ou quer trocar experiências sobre desenvolvimento? Entre em contato.'}</p>
           <ul className="contact-links" onClick={onExit}>
             <li><a href={'mailto:' + profile.email}><ContactIcon type="email" /><span><small>E-mail</small>{profile.email}</span><span aria-hidden="true">↗</span></a></li>
-            <li><a href={profile.discord} target="_blank" rel="noopener noreferrer"><ContactIcon type="discord" /><span><small>Discord</small>Abrir meu perfil</span><span aria-hidden="true">↗</span></a></li>
+            <DiscordContact />
             {editing && <>
               <li><a href={profile.x} target="_blank" rel="noopener noreferrer"><ContactIcon type="x" /><span><small>X</small>@sab_editar</span><span aria-hidden="true">↗</span></a></li>
               <li><a href={profile.instagram} target="_blank" rel="noopener noreferrer"><ContactIcon type="instagram" /><span><small>Instagram</small>@sab_editar</span><span aria-hidden="true">↗</span></a></li>
