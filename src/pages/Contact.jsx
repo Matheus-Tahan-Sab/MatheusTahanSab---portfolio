@@ -1,3 +1,4 @@
+import './contact-discord.css';
 import { useState } from 'react';
 import Section from '../components/ui/Section.jsx';
 import { profile } from '../data/profile.js';
@@ -33,25 +34,22 @@ function DiscordContact() {
     }
   }
 
-  return <li>
-    <a href="https://discord.com/channels/@me" target="_blank" rel="noopener noreferrer">
+  return <li className="discord-contact">
+    <div className="discord-contact-heading">
       <ContactIcon type="discord" />
-      <span><small>Discord</small>{english ? 'Open Discord' : 'Abrir Discord'}</span>
-      <span aria-hidden="true">↗</span>
-    </a>
-    <div style={{ padding: '0.25rem 0.75rem 1rem' }}>
-      <p style={{ margin: '0 0 0.6rem', overflowWrap: 'anywhere' }}>
-        <strong translate="no" style={{ userSelect: 'all' }}>{discordUsername}</strong>
-      </p>
-      <button className="button" type="button" onClick={copyUsername} style={{ minHeight: 44, maxWidth: '100%' }}>
+      <span className="discord-contact-identity"><small>Discord</small><strong translate="no">{discordUsername}</strong></span>
+      <button className="discord-copy" type="button" onClick={copyUsername}>
         {english ? 'Copy username' : 'Copiar usuário'}
       </button>
-      <p style={{ margin: '0.6rem 0 0', fontSize: '0.875rem', lineHeight: 1.5 }}>
-        {english
-          ? 'In Discord, go to Friends → Add Friend and paste this username. Once accepted, you can send me a message.'
-          : 'No Discord, vá em Amigos → Adicionar amigo e cole este usuário. Após eu aceitar, você poderá me enviar uma mensagem.'}
-      </p>
-      <p role="status" aria-live="polite" style={{ margin: '0.4rem 0 0', fontSize: '0.875rem' }}>{copyStatus}</p>
+    </div>
+    <div className="discord-contact-help">
+      <p>{english
+        ? 'Add me in Friends → Add Friend using this username.'
+        : 'Me adicione em Amigos → Adicionar amigo usando este usuário.'}</p>
+      <a href="https://discord.com/channels/@me" target="_blank" rel="noopener noreferrer">
+        {english ? 'Open Discord' : 'Abrir Discord'} <span aria-hidden="true">↗</span>
+      </a>
+      <p className="discord-copy-status" role="status" aria-live="polite">{copyStatus}</p>
     </div>
   </li>;
 }
