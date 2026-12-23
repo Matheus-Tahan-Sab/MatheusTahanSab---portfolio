@@ -1,6 +1,38 @@
 // Trabalhos selecionados pelo Sab para apresentação pública.
-// Novos trabalhos do canal LukeNIN conferidos no YouTube em 26/11/2026.
+// Últimos vídeos adicionados: títulos e capas conferidos no YouTube em 23/12/2026.
 export const videoProjects = [
+  {
+    id: 'Cm2kSoULcDs',
+    title: "EU E MEU EDITOR TIVEMOS QUE BEBER O OCEANO INTEIRO...E ELIMINAMOS NOSSAS PEDRAS NO RIM",
+    category: 'Vídeos longos',
+    description: 'Edição para o canal LukeNIN.',
+    href: 'https://www.youtube.com/watch?v=Cm2kSoULcDs&t=115s',
+    thumbnail: 'https://i.ytimg.com/vi/Cm2kSoULcDs/hqdefault.jpg',
+  },
+  {
+    id: 'zYPvq5zKoEk',
+    title: "CLIQUEI 1 MILHÃO DE VEZES NUM BOTÃO...E FIZ 100% (Click the Button)",
+    category: 'Vídeos longos',
+    description: 'Edição para o canal LukeNIN.',
+    href: 'https://www.youtube.com/watch?v=zYPvq5zKoEk&t=68s',
+    thumbnail: 'https://i.ytimg.com/vi/zYPvq5zKoEk/hqdefault.jpg',
+  },
+  {
+    id: 'I8_tHyfc8AA',
+    title: "UM COFRE, 1 MILHÃO DE MOEDAS E UMA PÁ - 100% (one million coins)",
+    category: 'Vídeos longos',
+    description: 'Edição para o canal LukeNIN.',
+    href: 'https://www.youtube.com/watch?v=I8_tHyfc8AA',
+    thumbnail: 'https://i.ytimg.com/vi/I8_tHyfc8AA/hqdefault.jpg',
+  },
+  {
+    id: 'UujnJfZdiC8',
+    title: "FIZ 100% DO JOGO DE CATAR FOLHA E FOI...CANSATIVO DEMAIS - (Leaf it alone)",
+    category: 'Vídeos longos',
+    description: 'Edição para o canal LukeNIN.',
+    href: 'https://www.youtube.com/watch?v=UujnJfZdiC8&t=614s',
+    thumbnail: 'https://i.ytimg.com/vi/UujnJfZdiC8/hqdefault.jpg',
+  },
   {
     id: 'VQHU3TsydKg',
     title: 'COMO PEGAR A MCLAREN SENNA NO GTA 6!!!',
